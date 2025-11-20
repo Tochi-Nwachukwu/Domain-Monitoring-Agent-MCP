@@ -1,0 +1,21 @@
+[project]
+name = "domain-monitoring-agent-mcp"
+version = "0.1.0"
+description = "AI-powered DNS domain monitoring system to track any domain worldwide - get alerts for expiring domains, monitor competitors, and identify acquisition opportunities"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.5.0",
+    "gradio>=4.0.0",
+    "mcp>=1.0.0",
+    "fastmcp>=0.1.0",
+    "openai-agents>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter>=1.0.0",
+    "ipykernel>=6.25.0",
+]
